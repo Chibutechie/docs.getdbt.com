@@ -1,6 +1,8 @@
 from manim import *
 import networkx as nx
 
+import utils.transport
+import utils.session
 # Colors
 DBT_PURPLE = ManimColor.from_hex("#8B5CF6")
 BOX_COLOR = DARK_GREY

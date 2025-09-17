@@ -12,7 +12,6 @@ website/node_modules
 website/i18n/*
 
 # IDE configs
-.vscode
 .idea
 
 # Local Netlify folder
@@ -22,3 +21,4 @@ website/i18n/*
 
 # Local Vercel folder
 .vercel
+config.bat
